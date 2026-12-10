@@ -5,6 +5,8 @@ import org.junit.jupiter.api.Test;
 
 class BoxTest {
 
+    // box.set(42) для Box<String> не компилируется: параметр типа не принимает Integer
+
     @Test
     void storesStringValue() {
         Box<String> box = new Box<>("first");
